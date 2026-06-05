@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# Binaries
+book-app
+*.exe
+*.out
+
+# Go build cache
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
